@@ -1,0 +1,236 @@
+100,0,'Miraillette',1
+101,0,'Tamaris',1
+200,0,'Ales Gare Routiere',2
+201,0,'Hopital',2
+301,0,'Pist 4',3
+300,0,'Roussel',3
+400,0,'Ales Gare Routiere',4
+401,0,'La Royale',4
+600,0,'Ales Etbalissements Scolaires',6
+601,0,'Ales Rieu',6
+700,0,'Barbusse',7
+701,0,'Chemin D Avenes',7
+800,0,'Ales Gare Routiere',8
+801,0,'Laurian',8
+1000,0,'Ales Gare Routiere',10
+1001,0,'St Julien Rosiers',10
+1100,0,'Ales Gare Routiere',11
+1101,0,'St Martin Valguagues',11
+1200,0,'Ecoles St Martin',12
+1201,0,'St Martin Valguagues',12
+2000,0,'Ales Gare Routiere',20
+2001,0,'Salindres',20
+3000,0,'Ales Gare Routiere',30
+3001,0,'St Privat Vieux',30
+3100,0,'Ales',31
+3101,0,'St Privat Vieux',31
+4100,0,'Ales Gare Routiere',41
+4101,0,'Mejannes Ales/St Privat Vieux',41
+4200,0,'College Jbd Salindres',42
+4201,0,'Mejannes Ales',42
+4301,0,'Ales Gare Routiere',43
+4300,0,'Cfa Mejannes',43
+5000,0,'Ales Gare Routiere',50
+5001,0,'St Hilaire Brethmas',50
+5100,0,'Ales',51
+5101,0,'St Hilaire Brethmas',51
+5300,0,'Lycee J.Prevert',53
+5301,0,'Monteils',53
+6000,0,'Ales',60
+6001,0,'St Christol Ales',60
+6100,0,'Ales',61
+6101,0,'St Christol Ales',61
+6301,0,'Ales Gare Routiere',63
+6300,0,'Cfa Cevenole',63
+6500,0,'Lycee J.Prevert',65
+6501,0,'Tamaris',65
+6601,0,'La Royale',66
+6600,0,'Lycee J.Prevert',66
+7101,0,'Anduze',71
+7100,0,'College Florian',71
+7200,0,'Ales',72
+7201,0,'Boisset & Gaujac/St Jean Gard',72
+7301,0,'Boisset & Gaujac/St Christol Ales',73
+7300,0,'College Florian',73
+7400,0,'College Florian',74
+7401,0,'Generargues',74
+7600,0,'College M.Lapierre',76
+7601,0,'Thoiras',76
+7701,0,'College M.Lapierre/Thoiras',77
+7700,0,'Ecole Thoiras',77
+8100,0,'Ales',81
+8101,0,'Mares/St Jean Gard',81
+8200,0,'Ecole St Jean Pin',82
+8201,0,'St Jean Pin',82
+8300,0,'Am',83
+8301,0,'Pm',83
+8400,0,'Anduze',84
+8401,0,'Mialet',84
+9100,0,'Ales Gare Routiere',91
+9101,0,'St Paul Coste',91
+9200,0,'Cendras',92
+9201,0,'St Paul Coste',92
+9300,0,'Ecoles Cendras',93
+9301,0,'Lamelouze/Soustelle',93
+10101,0,'Ales',101
+10100,0,'Lycee J.Prevert',101
+11000,0,'Ales',110
+11001,0,'Chamborigaud',110
+11300,0,'Ecole Vernarede',113
+11301,0,'Vernarede',113
+12101,0,'Ecole Genolhac',121
+12100,0,'Genolhac',121
+12201,0,'Bonnevaux',122
+12200,0,'Genolhac',122
+12301,0,'Aujac',123
+12300,0,'Genolhac',123
+12401,0,'Affenadou/Portes',124
+12400,0,'Genolhac',124
+21000,0,'Ales',210
+21001,0,'Le Martinet',210
+21100,0,'College Deparcieux',211
+21101,0,'Les Mages',211
+21201,0,'Le Martinet',212
+21200,0,'St Ambroix',212
+21301,0,'Allegre Fumades/Rousson',213
+21300,0,'Jean Baptiste Dumas Salindres',213
+21400,0,'Ecole Rousson',214
+21401,0,'Rousson',214
+21501,0,'Les Mages',215
+21500,0,'St Ambroix',215
+22000,0,'Ales',220
+22001,0,'St Julien Rosiers',220
+23000,0,'Ales',230
+23001,0,'Besseges/Molieres Sur Ceze',230
+23400,0,'Besseges/Robiac Rochessadoule',234
+23401,0,'Robiac Rochessadoule',234
+24100,0,'Besseges',241
+24101,0,'Chamborigaud',241
+24200,0,'Besseges',242
+24201,0,'Bonnevaux',242
+24301,0,'Aujac',243
+24300,0,'Besseges',243
+24401,0,'Aujac',244
+24400,0,'Besseges',244
+31000,0,'Ales',310
+31001,0,'Navacelles/Vallerargues',310
+31100,0,'Jbd Salindres',311
+31101,0,'Navacelles',311
+31200,0,'Brouzet Ales',312
+31201,0,'Ecoles/Plans',312
+31301,0,'Brouzet Ales',313
+31300,0,'Ecole Navacelles',313
+41000,0,'Ales',410
+41001,0,'Euzet',410
+41100,0,'St Etienne Olm',411
+41101,0,'St Jean Ceyrargues',411
+41200,0,'Ecoles',412
+41201,0,'St Dezery',412
+41300,0,'Esperandieu',413
+41301,0,'Trois Ours',413
+51000,0,'Ales',510
+51001,0,'Brignon',510
+51100,0,'Brignon',511
+51101,0,'Martignargues',511
+51201,0,'Brignon/Ecoles Cruviers Lascours',512
+51200,0,'Ecoles Brignon',512
+61000,0,'Ales',610
+61001,0,'Quissac',610
+61801,0,'Cardet/Ribaute Tavernes',618
+61800,0,'College Ledignan',618
+62000,0,'Ales',620
+62001,0,'Lezan',620
+62100,0,'Massillargues Attuech',621
+62101,0,'Tornac',621
+63000,0,'Ales',630
+63001,0,'St Theodorit',630
+71000,0,'Anduze',710
+71001,0,'Lasalle',710
+71201,0,'St Croix Caderle',712
+71200,0,'St Jean Gard',712
+71401,0,'Colognac',714
+71400,0,'Ecole Lasalle',714
+90200,0,'Grand Combe',902
+90201,0,'Lamelouze',902
+90300,0,'Ales Gare Routiere',903
+90301,0,'Centre Epide',903
+91000,0,'Ales',910
+91001,0,'Grand Combe',910
+91101,0,'Champclauson',911
+91100,0,'College Leo Larguier',911
+91200,0,'Ecole Paul Langevin',912
+91201,0,'Salles Gardon',912
+91300,0,'College Leo Larguier',913
+91301,0,'Salles Gardon',913
+91400,0,'Am',914
+91401,0,'Pm',914
+91500,0,'Ecole Affenadou',915
+91501,0,'Le Mazel',915
+91600,0,'College Leo Larguier',916
+91601,0,'Laval Pradel',916
+91800,0,'Am',918
+91801,0,'Pm',918
+92101,0,'Meinquine',921
+92100,0,'Portal',921
+92200,0,'Marche Grand Combe',922
+92300,0,'Marche Grand Combe',923
+92301,0,'Salles Gardon',923
+92400,0,'Ecoles Grd Combe',924
+92401,0,'Grand Combe',924
+92501,0,'Grand Combe',925
+92500,0,'Marche Grand Combe',925
+92600,0,'Grand Combe',926
+92601,0,'La Vernarede',926
+92700,0,'Grand Combe',927
+92701,0,'Laval Pradel',927
+92801,0,'Branoux Taillades',928
+92800,0,'Grand Combe',928
+92901,0,'Branoux Taillades',929
+92900,0,'Grand Combe',929
+93001,0,'Branoux Taillades',930
+93000,0,'Grand Combe',930
+93300,0,'Grand Combe/Ste Cecile Andorge',933
+93301,0,'Ste Cecile Andorge',933
+93401,0,'Branoux Taillades',934
+93400,0,'Ecole Branoux Taillades',934
+93500,0,'Ecole Ste Cecile',935
+93501,0,'Ste Cecile Angorge',935
+99001,0,'Etoiles Besseges/Meuh Folle',990
+99000,0,'Meuh Folle',990
+99100,0,'Alesy Bleu',991
+99200,0,'Alesy Verte',992
+99300,0,'Alesy Orange',993
+4000501,0,'Forges',40005
+4000500,0,'Hopital',40005
+4000901,0,'Ales Brueges',40009
+4000900,0,'Ales Gare Routiere',40009
+4001000,0,'Ales Gare Sncf',40010
+4001001,0,'St Martin Valguagues',40010
+4001500,0,'Ales Gare Routiere',40015
+4001501,0,'Lavabreille',40015
+4002001,0,'Alumni',40020
+4002200,0,'Ales Gare Routiere',40022
+4002201,0,'Le Castellas',40022
+4004000,0,'Ales Gare Routiere',40040
+4004001,0,'Les Claux',40040
+4005000,0,'Gare Sncf',40050
+4005500,0,'Ales Gare Routiere',40055
+4005501,0,'Legue',40055
+4006500,0,'Lycee J.Prevert',40065
+4006501,0,'Tamaris',40065
+4006601,0,'La Royale',40066
+4006600,0,'Lycee J.Prevert',40066
+4007000,0,'Ales Gare Routiere',40070
+4007001,0,'Bagard',40070
+4008000,0,'Ales Gare Routiere',40080
+4008001,0,'Font Bastide',40080
+4009000,0,'Ales Gare Routiere',40090
+4009001,0,'Pegairolles',40090
+4041000,0,'Ales',40410
+4041001,0,'Euzet',40410
+4061000,0,'Ales',40610
+4061001,0,'Lezan',40610
+4071001,0,'Lasalle',40710
+4071000,0,'Thoiras',40710
+4071201,0,'St Croix Caderle',40712
+4071200,0,'St Jean Gard',40712

@@ -1,6 +1,13 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_id_cleanup_regex": "^0+",
+    "route_short_name_cleaners": [
+        {
+            "regex": "^0+",
+            "comment": "Remove leading zeros"
+        }
+    ],
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,

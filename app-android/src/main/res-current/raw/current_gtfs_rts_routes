@@ -1,0 +1,121 @@
+1,'1','Tamaris - La Miraillette','D20A11',49,3
+2,'2','Hopital - Gare Routiere','008C3C',50,3
+3,'3','Pist 4 - Malraux - Roussel','008DC9',51,3
+4,'4','La Royale - Gare Routiere','FFCD00',52,3
+6,'6','Ales - Desserte Colleges Ales','C5AE94',54,3
+7,'7','Le Rieu - Ales Barbusse','FFB601',55,3
+8,'8','Bas Bresis - Ales Gare Routiere','B1DFF5',56,3
+10,'10','Navette Ales Gr - St Martin - St Julien','A466A7',1567,3
+11,'11','St Martin Valgalgues - Ales Gare Routiere','8565A9',1568,3
+12,'12','St Martin Valgalgues - Ecole St Martin','C5AE94',1569,3
+20,'20','Salindres - Ales Gare Routiere','814A41',1598,3
+30,'30','Navette St Privat - Ales Gare Routiere','B28220',1629,3
+31,'31','St Privat Vieux - Ales Gare Routiere','F0858D',1630,3
+41,'41','Mejannes - Ales','009640',1661,3
+42,'42','Mejannes / Mons - Ces De Salindres','C5AE94',1662,3
+43,'43','Ales - Cfa De Mejannes','C5AE94',1663,3
+50,'50','Navette St Hilaire - Ales Gare Routiere','AAC811',1691,3
+51,'51','St Hilaire Brethmas (Village) - Ales','DDCA00',1692,3
+53,'53','St Hilaire Brethmas - Prevert','DCCA12',1694,3
+60,'60','Navette St Christol - Ales Gare Routiere','A5BECD',1722,3
+61,'61','St Christol Ales - Ales Gare Routiere','007B99',1723,3
+63,'63','Cfa Cevenole - St Christol Ales','C5AE94',1725,3
+65,'65','Tamaris - Prevert','C5AE94',1727,3
+66,'66','La Royale - Prevert','C5AE94',1728,3
+71,'71','Anduze - College De Florian','C5AE94',1754,3
+72,'72','Saint Jean Du Gard - Ales','EA5297',1755,3
+73,'73','Christol - Bagard - Boisset - Massillargues - Ecoles Anduze','C5AE94',1756,3
+74,'74','Blateiras - Generargues - College Florian (Anduze)','C5AE94',1757,3
+76,'76','Thoiras (Prades) - College St Jean Gard','C5AE94',1759,3
+77,'77','Thoiras (Pages) Ecole De Thoiras','C5AE94',1760,3
+81,'81','St Jean Gard - Ales Gare Routiere','E84E0F',1785,3
+82,'82','Ecole De Saint Jean Du Pin','C5AE94',1786,3
+83,'83','Sirp: Generargues - Mialet - St Sebastien D Aigrefeuille','C5AE94',1787,3
+84,'84','Anduze - Mialet','C5AE94',1788,3
+91,'91','St Paul Coste - Ales Gare Routiere','C57100',1816,3
+92,'92','St Paul Coste - Ecole Cendras','C5AE94',1817,3
+93,'93','Lamelouze - Soustelle - Ecole Cendras','C5AE94',1818,3
+101,'101','Navette J Prevert','C5AE94',48626,3
+110,'110','Ales - La Jasse','B078A0',48656,3
+113,'113','La Vernarede','C5AE94',48659,3
+121,'121','Concoules - College Ecoles Genolhac','C5AE94',48688,3
+122,'122','Bonnevaux - College Ecoles Genolhac','C5AE94',48689,3
+123,'123','Chambon - Senechas - College Ecoles Genolhac','C5AE94',48690,3
+124,'124','Genolhac - Portes - Ales','C5AE94',48691,3
+210,'210','Le Martinet - Ales','0090D7',49617,3
+211,'211','Les Mages - College Du Martinet','C5AE94',49618,3
+212,'212','Le Martinet - St Ambroix','B71173',49619,3
+213,'213','Allegre - Salindres','C5AE94',49620,3
+214,'214','Rousson - Ecole De Rousson','C5AE94',49621,3
+215,'215','Desserte Ecole & College St Ambroix','C5AE94',49622,3
+220,'220','Saint Julien Les Rosiers - Ales','4CC2F1',49648,3
+230,'230','Robiac Rochessadoule - Gagnieres - Besseges - Ales','72B9D4',49679,3
+234,'234','Ecole Robiac Rochassadoule & College Bessege','C5AE94',49683,3
+241,'241','Genolhac - Besseges','B71173',49711,3
+242,'242','Bonnevaux - Besseges','B71173',49712,3
+243,'243','Aujac - Besseges (Parcours Approche Lyceens)','C5AE94',49713,3
+244,'244','Aujac - College Ecoles Besseges','C5AE94',49714,3
+310,'310','Vallerargues-Brouzet-Ales','9CA2D2',50578,3
+311,'311','Bouquet-College Salindres','C5AE94',50579,3
+312,'312','Sirp: Brouzet Navacelles Auzon','C5AE94',50580,3
+313,'313','Sirp: Mas Ravin Navacelles','C5AE94',50581,3
+410,'410','Euzet - Ales','00957E',51539,3
+411,'411','Sirp: St Etienne Martignargues St Cesaire St Jean','C5AE94',51540,3
+412,'412','Sirp: St Maurice Castelnau St Dezery','C5AE94',51541,3
+413,'413','Sirp: St Just Euzet St Hippolyte Caton','C5AE94',51542,3
+510,'510','Brignon - Ales','617B21',52500,3
+511,'511','St Hippolyte College Gardonnenque','C5AE94',52501,3
+512,'512','Sirp: Cruviers Lascours','C5AE94',52502,3
+610,'610','Quissac - Ales','54A6B8',53461,3
+618,'618','Desserte College De Ledignan','C5AE94',53469,3
+620,'620','Lezan - Ales','73AB91',53492,3
+621,'621','Tornac - Massilargues','C5AE94',53493,3
+630,'630','Saint Theodorit - Ales','009CBC',53523,3
+710,'710','Lasalle - Thoiras - Ales','607A2A',54422,3
+712,'712','Ste Croix Caderle - St Jean Gard','C5AE94',54424,3
+714,'714','St Bonnet - Lasalle','C5AE94',54426,3
+902,'902','Lamelouze - Malataverne - Grand Combe','C5AE94',56315,3
+903,'903','Centre Epide','C5AE94',56316,3
+910,'910','La Grande Combe - Ales','D5AD00',56344,3
+911,'911','Champclauson- La Grand Combe','C5AE94',56345,3
+912,'912','Habitarelle - Salles Gardon','C5AE94',56346,3
+913,'913','Salles Gradon - Grand Combe','C5AE94',56347,3
+914,'914','Portes - Laval Pradel','C5AE94',56348,3
+915,'915','Laval Pradel - Pontil - Affenadou','C5AE94',56349,3
+916,'916','Laval Pradel - Grand Combe','C5AE94',56350,3
+918,'918','Laval Pradel - Mas Dieu','C5AE94',56352,3
+921,'921','Champclauson- La Grand Combe','B71173',56376,3
+922,'922','L''Arboux - La Grand Combe','B71173',56377,3
+923,'923','La Favede - La Grand Combe','B71173',56378,3
+924,'924','La Grand Combe - Ecoles','C5AE94',56379,3
+925,'925','Ribes - Marche De La Grand Combe','C5AE94',56380,3
+926,'926','Venarede - Marche Grand Combe','C5AE94',56381,3
+927,'927','Pradel - Marche Grand Combe','C5AE94',56382,3
+928,'928','Branoux - Marche Grand Combe','C5AE94',56383,3
+929,'929','Branoux - Marche Grand Combe','C5AE94',56384,3
+930,'930','Branoux - La Grand Combe','C5AE94',56406,3
+933,'933','Ste Cecile Andorge - Grand Combe','C5AE94',56409,3
+934,'934','Branoux - Ecole Taillades','C5AE94',56410,3
+935,'935','Ecole Sainte Cecile D''Andorge','C5AE94',56411,3
+990,'990','Navette Speciale','8C8C8C',56592,3
+991,'991','Navette Alesy Bleu','008DC9',56593,3
+992,'992','Navette Alesy Verte','008C3C',56594,3
+993,'993','Navette Alesy Orange','FFCD00',56595,3
+40005,'5D','Tad Hopital - Forges','B1DFF5',1711,3
+40009,'9D','Tad Brueges - Ales Gare Routiere','B1DFF5',1835,3
+40010,'10D','Tad St Martin Valgalgues - Ales','B1DFF5',48645,3
+40015,'15D','Tad Lavabreille - Ales Gare Routiere','B1DFF5',48800,3
+40020,'20D','Ales Gare Routiere - Maison Eleves Alumni','814A42',49606,3
+40022,'22D','Tad Ehpad Le Castellas Rouson','B1DFF5',49668,3
+40040,'40D','Tad Mons - Ales Gare Routiere','B1DFF5',51528,3
+40050,'50D','Tad St Hilaire Brethmas - Ales Gare Routiere','B1DFF5',52489,3
+40055,'55D','Tad Legue St Hilaire - Ales Gare Routiere','B1DFF5',52644,3
+40065,'65D','Tad Tamaris - Prevert','C5AE94',53605,3
+40066,'66D','Tad La Royale - Prevert','C5AE94',53636,3
+40070,'70D','Tad Bagard - Ales Gare Routiere','B1DFF5',54411,3
+40080,'80D','Tad St Jean Pin - Ales Gare Routiere','B1DFF5',55372,3
+40090,'90D','Tad St Paul Coste - Ales Gare Routiere','B1DFF5',56333,3
+40410,'410D','Tad Euzet - Ales','00957E',1597777,3
+40610,'610D','Tad Quissac - Ales','54A6B8',1657359,3
+40710,'710D','Tad Lasalle - Thoiras - Ales','607A2A',1687150,3
+40712,'712D','Tad Ste Croix Caderle - St Jean Gard','C5AE94',1687212,3
